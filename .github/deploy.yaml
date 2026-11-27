@@ -12,9 +12,9 @@ sources:
     repository: cmangos/mangos-{variant}
     branch: master
     pins:
-      classic: b075d5c980a9e9638af9c9eac94f6e4d77f743cf
-      tbc: 397db44b9245119192423b951100bb106029cae2
-      wotlk: 6d4467333206d74497fa5f0e4add0467eea4968a
+      classic: 3b0ab3e8479c722f37f907eb90be6ba9d5a8ce66
+      tbc: 4afd65b301d85e06a5347e383b1ce6ea3db43714
+      wotlk: 9b606967c5eca5ab9a67082af5e2364af59538b2
     cutoffs:
       classic: 1aea167db3494eb4fe9667227b886d2f662627f6
       tbc: 9eec6120a4a3098ed6d909e34334c9b0fb2ffb3b
