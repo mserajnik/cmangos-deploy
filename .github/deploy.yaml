@@ -33,7 +33,7 @@ sources:
   playerbots:
     repository: cmangos/playerbots
     branch: master
-    pin: 50f4697414fd241f9db40433b41f6cf6970daeb2
+    pin: ce49fd02c4c51661f79ae483f52571a939c31653
     cutoff: c33dfac220eb624761b6737324071ad7fae5b39f
 
 # Each expansion is a variant and gets its own server and database packages.
