@@ -28,11 +28,6 @@ RUN \
     ca-certificates \
     cmake \
     git \
-    libboost-all-dev \
-    libbz2-dev \
-    libcurl4-openssl-dev \
-    libicu-dev \
-    libmysqlclient-dev \
     libssl-dev && \
   git clone "$CMANGOS_CORE_REPOSITORY_URL" /build/core && \
   git clone "$CMANGOS_PLAYERBOTS_REPOSITORY_URL" /build/playerbots && \
@@ -105,15 +100,6 @@ RUN \
   apt update && \
   apt install -y --no-install-recommends \
     ca-certificates \
-    libboost-filesystem1.90.0 \
-    libboost-program-options1.90.0 \
-    libboost-regex1.90.0 \
-    libboost-serialization1.90.0 \
-    libboost-thread1.90.0 \
-    libbz2-1.0 \
-    libcurl4t64 \
-    libicu78 \
-    libmysqlclient24 \
     libssl3t64 \
     netcat-openbsd \
     tzdata && \
