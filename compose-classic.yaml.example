@@ -83,7 +83,6 @@ services:
       - ./config/classic/anticheat.conf:/opt/cmangos/config/anticheat.conf:ro
       - ./config/classic/ahbot.conf:/opt/cmangos/config/ahbot.conf:ro
       - ./config/classic/aiplayerbot.conf:/opt/cmangos/config/aiplayerbot.conf:ro
-      - ./config/classic/mods.conf:/opt/cmangos/config/mods.conf:ro
       - ./storage/classic/mangosd/extracted-data:/opt/cmangos/storage/data:ro
       - ./storage/classic/mangosd/logs:/opt/cmangos/storage/logs
     # The `&mangosd-environment` anchor is used by the `check-deploy-version`

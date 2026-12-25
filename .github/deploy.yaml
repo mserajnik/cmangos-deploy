@@ -64,10 +64,9 @@ diff:
     # A new `find_package(...)` in `CMakeLists.txt` or a new dependency in
     # `dep/CMakeLists.txt` can add a package the server image has to install.
     # The configuration templates are the sources of the `*.conf.example` files
-    # under `config/`. Only Classic has `mods.conf`.
+    # under `config/`.
     - source: core
       files: [CMakeLists.txt, dep/CMakeLists.txt, src/game/Anticheat/module/anticheat.conf.dist.in, src/game/AuctionHouseBot/ahbot.conf.dist.in, src/mangosd/mangosd.conf.dist.in, src/realmd/realmd.conf.dist.in]
-    - {source: core, variants: [classic], files: [src/mangosd/mods.conf.dist.in]}
     # `docker/database/db-functions.sh` repeats the installation and update
     # steps of `InstallFullDB.sh`. A change to them may need the same change
     # there.

@@ -18,11 +18,6 @@ anticheat.conf
 ahbot.conf
 aiplayerbot.conf"
 
-if [ "${CMANGOS_EXPANSION:-}" = "classic" ]; then
-  required_files="$required_files
-mods.conf"
-fi
-
 while IFS= read -r config_name; do
   config_file="$config_dir/$config_name"
 

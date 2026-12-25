@@ -54,14 +54,12 @@ The steps set up Classic. For TBC or WotLK, replace `classic` with `tbc` or
    cp config/classic/ahbot.conf.example config/classic/ahbot.conf
    cp config/classic/aiplayerbot.conf.example config/classic/aiplayerbot.conf
    cp config/classic/anticheat.conf.example config/classic/anticheat.conf
-   cp config/classic/mods.conf.example config/classic/mods.conf
    ```
 
-   Only Classic has `mods.conf.example`, so skip the last line for TBC and
-   WotLK. Then adjust the copies to your liking, for example the `GameType` or
-   the `RealmZone` in your `config/classic/mangosd.conf`. The files describe
-   their options. Some options are set by the image and cannot be configured in
-   the files. A comment at the top of your `mangosd.conf`, `realmd.conf`, and
+   Then adjust the copies to your liking, for example the `GameType` or the
+   `RealmZone` in your `config/classic/mangosd.conf`. The files describe their
+   options. Some options are set by the image and cannot be configured in the
+   files. A comment at the top of your `mangosd.conf`, `realmd.conf`, and
    `anticheat.conf` lists them.
 
 2. Copy the example Compose file:
