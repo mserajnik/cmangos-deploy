@@ -12,6 +12,8 @@
 # - `WorldServerPort`, `BindIP`, `Ra.IP`, `Ra.Port`, `SOAP.IP`, and
 #   `SOAP.Port`: to use another port, change its host side in your
 #   `compose.yaml`.
+#
+# It also leaves out `SQLite.DownloadAddress`, which only applies to SQLite.
 
 #####################################
 # MaNGOS Configuration file         

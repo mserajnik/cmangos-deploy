@@ -12,7 +12,7 @@ ConfVersion=2021011201
 # Increasing/decreasing the Buy value makes the bot more/less eager to buy/bid on player items (or outbit player).
 # The bot checks each AH every second minute, unless the AHs are linked in which case the bot will check every
 # 40th second).
-# Values must be in range 0-100. Default values are Sell(10) and Buy(10).
+# Values must be in range 0-100. The bot is off with 0 for both, the default. To turn it on: Sell(10) and Buy(10).
 ###################################################################################################################
 # cmangos-deploy disables AHBot by default by setting both chances to 0.
 # Raise either above 0 to re-enable it (the CMaNGOS defaults are 10).

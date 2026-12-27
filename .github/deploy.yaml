@@ -12,9 +12,9 @@ sources:
     repository: cmangos/mangos-{variant}
     branch: master
     pins:
-      classic: d2f4d9edbb0af58fc5af9e2a4634f444578234d9
-      tbc: a12551d6ccf777708cb954c2f4149c13e2be7069
-      wotlk: 000ecf23dd18ac9ede5c721b9d91d8155862d1ee
+      classic: 877485625ea6ba85333f06147c52beeadf7aee80
+      tbc: 0154a43f93cf57db2d4a3a821e488fd396cecff3
+      wotlk: 12f83e74b37380ac4b0d176909e2fb19169d1a15
     cutoffs:
       classic: 1aea167db3494eb4fe9667227b886d2f662627f6
       tbc: 9eec6120a4a3098ed6d909e34334c9b0fb2ffb3b
@@ -33,7 +33,7 @@ sources:
   playerbots:
     repository: cmangos/playerbots
     branch: master
-    pin: ce49fd02c4c51661f79ae483f52571a939c31653
+    pin: ce08b0322e59c71498ae826ddd19ff28faf88454
     cutoff: c33dfac220eb624761b6737324071ad7fae5b39f
 
 # Each expansion is a variant and gets its own server and database packages.

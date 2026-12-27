@@ -10,6 +10,8 @@
 #   `compose.yaml` mounts.
 # - `RealmServerPort` and `BindIP`: to use another port, change its host side
 #   in your `compose.yaml`.
+#
+# It also leaves out `SQLite.DownloadAddress`, which only applies to SQLite.
 
 ############################################
 # MaNGOS realmd configuration file
