@@ -1,0 +1,16 @@
+diff --git a/src/realmd/AuthSocket.cpp b/src/realmd/AuthSocket.cpp
+index 23b3acf..0e168f2 100644
+--- a/src/realmd/AuthSocket.cpp
++++ b/src/realmd/AuthSocket.cpp
+@@ -259,7 +259,10 @@ boost::asio::awaitable<void> AuthSocket::Run()
+ 
+         DEBUG_LOG("[Auth] Got data for cmd %u", cmd);
+ 
+-        if (!co_await (this->*handler->handler)())
++        // cmangos-deploy: the call has a statement of its own, because GCC 15
++        // crashes when it is part of the `co_await` expression.
++        boost::asio::awaitable<bool> result = (this->*handler->handler)();
++        if (!co_await std::move(result))
+         {
+             DEBUG_LOG("[Auth] Connection ends after cmd %u", cmd);
+             break;
