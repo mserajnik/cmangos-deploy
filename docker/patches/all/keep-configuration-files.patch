@@ -1,0 +1,24 @@
+diff --git a/src/shared/Config/Config.cpp b/src/shared/Config/Config.cpp
+index 64095d3..0c30ffb 100644
+--- a/src/shared/Config/Config.cpp
++++ b/src/shared/Config/Config.cpp
+@@ -146,7 +146,9 @@ bool Config::SetServerSource(const std::string& file, bool asked, const std::str
+     options.asked = asked;
+     options.database = database;
+     options.environment = envVarPrefix;
+-    options.documentation = documentation;
++    // cmangos-deploy: `documentation` is left out, so the server only reads
++    // the configuration files, which are mounted read-only, and does not try
++    // to move their options to databases.
+     options.version_name = "ConfVersion";
+     options.shown = HidePassword;
+     return Done(start ? m_settings->start(std::move(options), AskInTerminal) : m_settings->open(std::move(options)));
+@@ -159,7 +161,7 @@ void Config::AddModule(const std::string& file, bool asked, const std::string& e
+     options.file = place;
+     options.asked = asked;
+     options.environment = envVarPrefix;
+-    options.documentation = documentation;
++    // cmangos-deploy: `documentation` is left out, as above.
+     options.version_name = "ConfVersion";
+ 
+     Module module{ place.stem().string(), std::make_shared<cm::config::Settings>(), "" };
